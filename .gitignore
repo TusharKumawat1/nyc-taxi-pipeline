@@ -1,0 +1,10 @@
+venv/
+data/raw/
+data/processed/
+*.duckdb
+.env
+dbt_project/target/
+dbt_project/dbt_packages/
+__pycache__/
+*.pyc
+.DS_Store
